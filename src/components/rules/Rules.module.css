@@ -1,0 +1,275 @@
+.rules {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: calc(var(--windowWidth) - 20px);
+  font-family: "Quicksand";
+  background-color: rgba(var(--rgbColor6), 0.6);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 10px;
+  margin: 10px 0;
+
+  /* background behavior (won't break global background, but keeps things sane here) */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.card {
+  width: 100%;
+  max-width: 1100px;
+  background: linear-gradient(
+    180deg,
+    rgba(var(--rgbColor6), 0.7),
+    rgba(var(--rgbColor6), 0.9)
+  );
+  border: 1px solid rgba(var(--rgbColor4), 0.3);
+  border-radius: 22px;
+  box-shadow: var(--boxShadow3);
+  overflow: hidden;
+}
+
+.header {
+  padding: 28px 22px 14px;
+  text-align: center;
+  border-bottom: 1px solid rgba(var(--rgbColor4), 0.2);
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(26px, 4vw, 38px);
+  font-family: "FredokaOne";
+  color: var(--color5);
+}
+
+.highlight {
+  color: var(--color2);
+}
+
+.subtitle {
+  margin: 8px auto 0;
+  color: rgba(var(--rgbColor5), 0.8);
+  font-size: calc(var(--fontSize) + 4px);
+  line-height: 1.6;
+  max-width: 760px;
+}
+
+/* Notice */
+.notice {
+  margin: 16px auto 0;
+  max-width: 860px;
+  display: flex;
+  gap: 12px;
+  text-align: left;
+  background: rgba(var(--rgbColor2), 0.14);
+  border: 1px solid rgba(var(--rgbColor2), 0.25);
+  border-radius: 16px;
+  padding: 14px;
+}
+
+.noticeIcon {
+  width: 34px;
+  height: 34px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(var(--rgbColor2), 0.18);
+  border: 1px solid rgba(var(--rgbColor2), 0.25);
+}
+
+.noticeText {
+  color: rgba(var(--rgbColor5), 0.9);
+  line-height: 1.55;
+}
+
+.noticeText strong {
+  color: var(--color2);
+}
+
+/* Grid */
+.rulesGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  padding: 20px;
+}
+
+@media (min-width: 820px) {
+  .rulesGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1320px) {
+  .rulesGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* only really matters on 2/3 column layouts */
+.wideSection {
+  grid-column: 1 / -1;
+}
+
+.ruleSection {
+  background: rgba(var(--rgbColor6), 0.8);
+  border: 1px solid rgba(var(--rgbColor4), 0.3);
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(var(--rgbColor4), 0.2);
+}
+
+.sectionIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(var(--rgbColor2), 0.2);
+  border: 1px solid rgba(var(--rgbColor2), 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sectionTitle {
+  margin: 0;
+  font-family: "FredokaOne";
+  color: var(--color2);
+  font-size: calc(var(--fontSize) + 8px);
+}
+
+.rulesList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ruleItem {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  background: rgba(var(--rgbColor6), 0.5);
+  border-radius: 12px;
+  border: 1px solid rgba(var(--rgbColor4), 0.2);
+}
+
+.ruleNumber {
+  width: 24px;
+  height: 24px;
+  background: var(--color2);
+  color: var(--color6);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.ruleText {
+  color: var(--color5);
+  line-height: 1.5;
+}
+
+/* Normal links (rare) */
+.ruleLink {
+  color: var(--color2);
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px dashed rgba(var(--rgbColor2), 0.6);
+}
+
+/* ✅ Inline “Click here” mini-button inside a rule row */
+.inlineLinkButton {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  margin-left: 6px;
+  border-radius: 999px;
+  font-weight: 800;
+  text-decoration: none;
+  color: var(--color2);
+  background: rgba(var(--rgbColor2), 0.14);
+  border: 1px solid rgba(var(--rgbColor2), 0.25);
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.inlineLinkButton:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.08);
+}
+
+/* Footer */
+.footer {
+  border-top: 1px solid rgba(var(--rgbColor4), 0.3);
+  padding: 20px;
+}
+
+.footerContent {
+  text-align: center;
+}
+
+.contactInfo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ✅ Unified CTA styles so nothing looks “weird” */
+.ctaPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color5);
+  font-size: calc(var(--fontSize) + 1px);
+  background: rgba(var(--rgbColor4), 0.3);
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(var(--rgbColor4), 0.4);
+}
+
+.ctaPill code {
+  background: rgba(var(--rgbColor2), 0.2);
+  color: var(--color2);
+  border-radius: 6px;
+  font-family: "Minecraftia";
+  font-size: calc(var(--fontSize) - 1px);
+  padding: 10px 8px 2px 8px;
+  line-height: calc(var(--fontSize));
+}
+
+/* Discord button now matches the “pill” system, but still looks clickable */
+.ctaButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  font-size: calc(var(--fontSize) + 1px);
+  font-weight: 800;
+  color: var(--color6);
+  background: linear-gradient(
+    135deg,
+    rgba(var(--rgbColor2), 0.95),
+    rgba(var(--rgbColor2), 0.78)
+  );
+  border-radius: 10px;
+  border: 1px solid rgba(var(--rgbColor2), 0.75);
+  text-decoration: none;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.ctaButton:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.08);
+}

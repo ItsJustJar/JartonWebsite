@@ -1,0 +1,66 @@
+[
+  {
+    "title": "🗣️ Chat Guidelines",
+    "items": [
+      "Chat is heavily enforced to minimize security risks and protect our players. Violations may result in removal of chat privileges.",
+      "Spamming / Flooding ↪ Do not spam, flood, encourage spam, or @ staff without a valid reason.",
+      "Toxicity ↪ Strict NO BULLYING policy. Harassment, bullying, or causing mass distress will be punished.",
+      "Links / Advertising ↪ No self-advertising. This is our community — do not promote your own servers or socials.",
+      "Inappropriate Chat ↪ No inappropriate topics/content, toxic behavior, bypassing the chat filter, or staff impersonation.",
+      "Mental Health ↪ Do not joke about or mention suicide, self-harm, or other sensitive topics.",
+      "Discrimination ↪ No racist, sexist, homophobic, or derogatory language toward any player.",
+      "DDoS & Dox ↪ No threats or attempts to DDoS/dox/exploit anyone. No IP grabbers or sharing personal information.",
+      "Hackusating / False Reports ↪ Do not falsely accuse players in public chat.",
+      "Sexual / Illicit Language ↪ No sexually oriented, explicit, or illegal content.",
+      "English Only ↪ English only in all text and voice chats within JartonMC.",
+      "Lying / Scamming Staff ↪ Lying to staff, giving false info, or attempting to scam staff during tickets/reports is prohibited.",
+      "Staff Disrespect / Harassment / Impersonation ↪ Do not argue with, insult, target, spam, or impersonate staff members.",
+      "Server Threats ↪ Threatening the server, staff, or community (DDoS/hacking/intimidation) is strictly prohibited."
+    ]
+  },
+  {
+    "title": "🎮 General Minecraft Rules",
+    "items": [
+      "Alt Accounts ↪ Max 2 accounts online at once. AFK-related punishments apply to all accounts.",
+      "Bypassing Punishments ↪ Using alts to evade mutes, bans, or restrictions is not allowed.",
+      "Botting ↪ Controlling many accounts for automation/spam/mining/farming is not allowed.",
+      "Printers ↪ Printer mods/programs are not allowed. Schematica/Litematica are allowed.",
+      "Exploits / Gameplay Bugs ↪ Do not abuse bugs or unintended mechanics for advantage.",
+      "Association ↪ Associating with cheaters may result in punishment.",
+      "Teleport Trapping ↪ No trapping/killing players via teleports (lava boxes, kill chambers, inescapable cages, etc.).",
+      "Idle AFK / AutoClick AFK ↪ No idle AFKing or autoclicking to farm/mine/collect resources while away.",
+      "Griefing ↪ No destroying, stealing, modifying, or tampering with builds/chests/farms that aren’t yours — even if unclaimed."
+    ]
+  },
+  {
+    "title": "🚫 Unfair Modifications",
+    "items": [
+      "Using unfair clients/mods that provide an advantage is strictly forbidden.",
+      "Examples include hacked clients like Wurst, Meteor, Aristois, and modifications like Auto Clicker.",
+      "Unfair Modification List ↪ Click here to view the list"
+    ]
+  },
+  {
+    "title": "🧑🏻‍🌾 Automatic Farming Guidelines",
+    "items": [
+      "Staff use discretion when judging automatic farms. If unsure, ask a Helper or Moderator before building.",
+      "Place Limits ↪ Observer: x64",
+      "Place Limits ↪ Piston & Sticky Piston: x64",
+      "Place Limits ↪ Hopper: x16",
+      "Flying Machines ↪ Any redstone-powered flying contraption (moving blocks/farms/players) is not allowed.",
+      "Killing Machines ↪ Automatic animal killing machines are not permitted (mobs dropping into lava/magma/etc.).",
+      "Chunk Loaders ↪ Nether portal minecart chunk loaders are not allowed.",
+      "Chunk Loaders ↪ Ender pearl stasis chamber chunk loaders (stasis every chunk) are not allowed."
+    ]
+  },
+  {
+    "title": "🤝 Trading Guidelines",
+    "items": [
+      "A trade is only considered IRL if it involves real-life currency (USD, Euros, etc.).",
+      "All IRL trades MUST be made within the official JartonMC store (gift cards, gifted coins, etc.).",
+      "Any IRL trading outside of the JartonMC store will result in a permanent ban.",
+      "Scamming ↪ IRL trade scamming results in a permanent ban AND full compensation for the victim.",
+      "IRL trade offers in the Discord trading channel are monitored and insured by the server."
+    ]
+  }
+]
